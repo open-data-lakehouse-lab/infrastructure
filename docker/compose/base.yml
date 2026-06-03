@@ -1,0 +1,5 @@
+services:
+  # Placeholder service for foundation validation
+  foundation:
+    image: busybox
+    command: echo "Infrastructure foundation is ready"

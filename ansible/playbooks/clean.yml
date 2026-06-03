@@ -1,0 +1,7 @@
+- name: Clean infrastructure foundation
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Print clean message
+      ansible.builtin.debug:
+        msg: "Ansible clean placeholder running"

@@ -1,0 +1,7 @@
+- name: Bootstrap infrastructure foundation
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Print bootstrap message
+      ansible.builtin.debug:
+        msg: "Ansible bootstrap placeholder running"
